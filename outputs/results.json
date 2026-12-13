@@ -1,0 +1,66 @@
+{
+  "admissions_2012": 99737,
+  "facility": "E",
+  "facility_admissions": 30665,
+  "facility_mean_los": 5.157834664927441,
+  "xbar_center": 5.161570329453541,
+  "sbar": 2.0818384464902597,
+  "xbar_ooc_phase1": 0,
+  "xbar_ooc_phase2": 0,
+  "s_ooc_total": 2,
+  "expected_false_alarms_per_year": 0.9855,
+  "pchart_pbar": 0.14854068155878036,
+  "pchart_ooc": 2,
+  "ewma_signals": 0,
+  "cusum_signals": 1,
+  "anom": {
+    "A": {
+      "mean": 3.271,
+      "size": 29961,
+      "signal": "below"
+    },
+    "B": {
+      "mean": 3.284,
+      "size": 29931,
+      "signal": "below"
+    },
+    "C": {
+      "mean": 4.892,
+      "size": 4692,
+      "signal": "above"
+    },
+    "D": {
+      "mean": 4.827,
+      "size": 4488,
+      "signal": "above"
+    },
+    "E": {
+      "mean": 5.158,
+      "size": 30665,
+      "signal": "above"
+    }
+  },
+  "detection_days": {
+    "Shewhart X-bar": {
+      "0.0": 157.8,
+      "0.1": 117.5,
+      "0.2": 52.6,
+      "0.3": 20.3,
+      "0.5": 4.6
+    },
+    "EWMA": {
+      "0.0": 160.8,
+      "0.1": 51.3,
+      "0.2": 13.4,
+      "0.3": 6.5,
+      "0.5": 3.3
+    },
+    "CUSUM": {
+      "0.0": 127.6,
+      "0.1": 33.7,
+      "0.2": 10.6,
+      "0.3": 5.9,
+      "0.5": 3.1
+    }
+  }
+}
